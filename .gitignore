@@ -1,0 +1,14 @@
+# Build output from deadlock_system/Makefile
+deadlock_system/deadlock_system
+deadlock_system/obj/
+*.o
+*.out
+
+# Runtime output
+deadlock_system/logs/*.log
+deadlock_system/data/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
